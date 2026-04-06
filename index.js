@@ -8,6 +8,6 @@ mongoose
     .then((result) => console.log("Connected."))
     .catch((err) => console.log(err));
 
-app.listen(process.env.PORT, (req, res) => {
-    console.log(`Listend to port no. ${process.env.PORT}`);
-});
+module.exports = (req, res) => {
+  return app(req, res);
+};
